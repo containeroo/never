@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1.29
 
-FROM --platform=$BUILDPLATFORM alpine:3.24 AS prep
+FROM --platform=$BUILDPLATFORM alpine:3.25 AS prep
 
 # Create writable runtime directories owned by the root group.
 # The setgid bit keeps new files/directories in group 0, which supports
