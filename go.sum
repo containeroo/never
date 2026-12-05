@@ -1,5 +1,5 @@
-github.com/containeroo/httpkit v0.2.0 h1:fu8FCosh6yhUIxz4ZZIxf6GY7mXn2endzpincKNdVnI=
-github.com/containeroo/httpkit v0.2.0/go.mod h1:Bls6WhCGipr/1GfPq/pNNfTVyBTaKM76c6/nqR0ep+4=
+github.com/containeroo/httpkit v0.3.0 h1:Wnp4fAWVYkfFO5s90nEseVzVZwzf4m+mA2j3FBPhWqk=
+github.com/containeroo/httpkit v0.3.0/go.mod h1:Bls6WhCGipr/1GfPq/pNNfTVyBTaKM76c6/nqR0ep+4=
 github.com/containeroo/httputils v0.0.2 h1:w+ZrkyQ6BqfJ9D6IebTOA+IbzZgd3scC+0cb4FiM8co=
 github.com/containeroo/httputils v0.0.2/go.mod h1:TrmDptapH6SBe6CeHFWY2kxy63O/9ZWBWrLKpc2SFjI=
 github.com/containeroo/resolver v0.6.1 h1:sBEEMY0qt4yfMr7CsM8Osws+U0i+uvdCP0AyTaMHI8I=
