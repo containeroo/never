@@ -7,6 +7,8 @@ on:
     branches:
       - main
     paths:
+      - ".github/workflows/build.yml"
+      - ".goreleaser.yaml"
       - "cmd/**"
       - "internal/**"
       - go.mod
@@ -51,3 +53,21 @@ jobs:
 
       - name: Run unit tests
         run: make test
+
+  release-config:
+    name: Check GoReleaser configuration
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+      - name: Read the release workflow's GoReleaser version
+        id: goreleaser
+        run: |
+          version=$(yq -er '[.jobs[].steps[]? | select(.uses == "goreleaser/goreleaser-action@*") | .with.version] | unique | select(length == 1) | .[0]' .github/workflows/build.yml)
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+      - uses: goreleaser/goreleaser-action@v7
+        with:
+          version: ${{ steps.goreleaser.outputs.version }}
+          install-only: true
+      - run: goreleaser check
